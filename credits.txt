@@ -1,0 +1,10 @@
+Sources and credits
+
+- [Solar System Scope](https://www.solarsystemscope.com/textures/) provided planetary, lunar and ring textures under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The maps for Saturn and its rings, the Sun, Mercury, Venus, Earth, the Moon, Mars, Jupiter, Uranus and Neptune were resized, converted to grayscale or opacity, projected and shaded.
+- [Saturn’s Streaming Hexagon, PIA17652](https://science.nasa.gov/resource/in-full-view-saturns-streaming-hexagon-black-and-white/) by NASA/JPL-Caltech/SSI/Hampton University. One frame was mapped onto Saturn’s north pole.
+- NASA reference material for the [galactic neighborhood](https://science.nasa.gov/solar-system/facts/), [planetary comparisons](https://nssdc.gsfc.nasa.gov/planetary/factsheet/), [Earth’s Moon](https://science.nasa.gov/moon/facts/), [Jupiter](https://science.nasa.gov/jupiter/facts/), [Saturn](https://science.nasa.gov/saturn/facts/), [Uranus](https://science.nasa.gov/uranus/facts/), the [Cassini Division](https://science.nasa.gov/resource/musical-rings-2/), [Cassini’s Grand Finale](https://science.nasa.gov/resource/cassini-by-the-numbers-the-grand-finale/) and [the view of Earth from Saturn](https://science.nasa.gov/photojournal/the-day-the-earth-smiled/).
+- The Milky Way, mountains, ice and spacecraft were illustrated with OpenAI image generation. Sound provided the original ambient score. The [DemoLab](https://github.com/google-gemini/demolab) frontend and parallax skills informed the layout and visual tests.
+- License notices for Unbounded, Manrope, Three.js and Lenis are in `licenses`. GSAP uses its [Standard License](https://gsap.com/standard-license/).
+
+
+Planet profiles draw on [NASA’s planetary guides](https://science.nasa.gov/solar-system/planets/). Select an orbit or planet to zoom in. Use Escape to return.

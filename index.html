@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="no-referrer">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Saturn — Kosmos</title>
+    <meta name="theme-color" content="#030303" />
+    <meta
+      name="description"
+      content="Find Saturn in the Milky Way and explore its neighborhood, from Earth and the Moon to Jupiter and Uranus."
+    />
+    <link rel="icon" href="./mark.svg" />
+    <link rel="preload" as="image" href="./view-0.webp" fetchpriority="high" />
+    <script type="module" crossorigin src="./assets/index-DfFZKGBH.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B7WrWXYR.css">
+  </head>
+  <body>
+    <div class="track" aria-hidden="true"></div>
+    <main>
+      <div class="universe" aria-hidden="true">
+        <img class="sky" alt="" src="./sky.webp" />
+        <div class="glow"></div>
+        <div class="world">
+          <div class="plates">
+            <img alt="" src="./view-0.webp" fetchpriority="high" />
+            <img alt="" data-src="view-1" />
+            <img alt="" data-src="view-2" />
+            <img alt="" data-src="view-8" />
+            <img alt="" data-src="view-9" />
+          </div>
+          <canvas></canvas>
+        </div>
+        <div class="mountains"><img src="./range.webp" alt="" fetchpriority="high" /></div>
+        <div class="layer ice-layer"><img alt="" data-src="ice" /></div>
+        <div class="layer galaxy-layer"><img alt="" data-src="milky-way" /></div>
+        <div class="layer earth-layer"><img alt="" data-src="earth" /></div>
+        <div class="layer moon-layer"><img alt="" data-src="moon" /></div>
+        <div class="layer jupiter-layer"><img alt="" data-src="jupiter" /></div>
+        <div class="layer uranus-layer"><img alt="" data-src="uranus" /></div>
+        <div class="layer probe-layer"><img alt="" data-src="probe" /></div>
+      </div>
+      <section class="scene horizon" aria-labelledby="saturn">
+        <div class="hero-title">
+          <h1 id="saturn"><img src="./wordmark.svg" alt="Saturn" /></h1>
+          <p class="subtitle">
+            <span class="address">Milky Way · Solar System</span>
+          </p>
+        </div>
+      </section>
+      <section
+        class="scene orbit"
+        aria-label="Saturn in orbit, with its entire ring system in view"
+        inert
+      ></section>
+      <section class="scene galactic" aria-labelledby="title-2" inert>
+        <div class="copy">
+          <h2 id="title-2">Milky Way</h2>
+          <p></p>
+          <p></p>
+        </div>
+        <button class="sun-pin" data-jump="3">
+          <span class="pin-point"></span><span class="pin-label"></span>
+        </button>
+      </section>
+      <section class="scene system" aria-labelledby="title-3" inert>
+        <div class="copy">
+          <h2 id="title-3">Solar system</h2>
+          <p></p>
+          <div class="instrument">
+            <button class="back-map"></button>
+            <div class="selector">
+              <button class="prev-body">←</button><strong class="body-name" aria-live="polite"></strong
+              ><button class="next-body">→</button>
+            </div>
+            <div class="bio" aria-live="polite"></div>
+            <dl>
+              <div>
+                <dt class="distance-label"></dt>
+                <dd class="distance"></dd>
+              </div>
+              <div>
+                <dt class="year-label"></dt>
+                <dd class="year"></dd>
+              </div>
+            </dl>
+            <div class="note definition"></div>
+            <div class="note reference"></div>
+          </div>
+        </div>
+
+        <div class="diagram">
+          <div class="chart" role="group">
+            <div class="star"><i></i><span></span></div>
+          </div>
+          <div class="scale"></div>
+        </div>
+      </section>
+      <section class="scene home right" aria-labelledby="title-4" inert>
+        <div class="copy">
+          <h2 id="title-4">Earth & Moon</h2>
+          <p></p>
+          <p></p>
+        </div>
+      </section>
+      <section class="scene giant" aria-labelledby="title-5" inert>
+        <div class="copy">
+          <h2 id="title-5">Jupiter</h2>
+          <p></p>
+          <p></p>
+        </div>
+      </section>
+      <section class="scene icegiant right" aria-labelledby="title-6" inert>
+        <div class="copy">
+          <h2 id="title-6">Uranus</h2>
+          <p></p>
+          <p></p>
+        </div>
+      </section>
+      <section class="scene rings" aria-labelledby="title-7" inert>
+        <div class="copy">
+          <h2 id="title-7">The rings</h2>
+          <p></p>
+          <p></p>
+        </div>
+      </section>
+      <section class="scene cassini right" aria-labelledby="title-8" inert>
+        <div class="copy">
+          <h2 id="title-8">Cassini</h2>
+          <p></p>
+          <p></p>
+        </div>
+      </section>
+      <section class="scene eclipse" aria-labelledby="title-9" inert>
+        <div class="copy">
+          <h2 id="title-9">Eclipse</h2>
+          <p></p>
+        </div>
+      </section>
+      <div class="grain"></div>
+    </main>
+    <header>
+      <button class="brand" data-jump="0" aria-label="Kosmos, return to the beginning">
+        <img src="./mark.svg" alt="" />Kosmos
+      </button>
+      <div class="controls">
+        <button class="language" aria-label="Переключить на русский">RU</button>
+        <button class="sound" aria-pressed="false" aria-label="Ambient sound">
+          <span class="wave" aria-hidden="true"
+            ><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
+          ></span>
+          <span class="sound-label" hidden></span>
+        </button>
+      </div>
+    </header>
+    <footer>
+      <button class="next" aria-label="Scroll to explore">
+        <span class="circle"
+          ><svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.25"
+            aria-hidden="true"
+          >
+            <path d="M12 3v17m-7-7 7 7 7-7" /></svg
+        ></span>
+      </button>
+      <div class="counter">
+        <div class="line"><span></span></div>
+      </div>
+    </footer>
+    <audio src="./orbit.mp3" loop preload="none"></audio>
+  </body>
+</html>
+
