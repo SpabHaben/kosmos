@@ -12,19 +12,19 @@
       content="Find Saturn in the Milky Way and explore its neighborhood, from Earth and the Moon to Jupiter and Uranus."
     />
     <link rel="icon" href="./mark.svg" />
-    <link rel="preload" as="image" href="./view-0.webp" fetchpriority="high" />
-    <script type="module" crossorigin src="./assets/index-DfFZKGBH.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-B7WrWXYR.css">
+
+    <script type="module" crossorigin src="./assets/index-BjraEmfZ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CUPKDBok.css">
   </head>
   <body>
     <div class="track" aria-hidden="true"></div>
     <main>
       <div class="universe" aria-hidden="true">
-        <img class="sky" alt="" src="./sky.webp" />
+        <img class="sky" alt="" src="./sky.webp" srcset="mobile/sky.webp 1728w, sky.webp 3200w" sizes="(max-width: 700px) 330px, 1500px" />
         <div class="glow"></div>
         <div class="world">
           <div class="plates">
-            <img alt="" src="./view-0.webp" fetchpriority="high" />
+            <img alt="" src="./view-0.webp" srcset="mobile/view-0.webp 1350w, view-0.webp 2650w" sizes="(max-width: 700px) 330px, 1500px" fetchpriority="high" />
             <img alt="" data-src="view-1" />
             <img alt="" data-src="view-2" />
             <img alt="" data-src="view-8" />
@@ -32,7 +32,7 @@
           </div>
           <canvas></canvas>
         </div>
-        <div class="mountains"><img src="./range.webp" alt="" fetchpriority="high" /></div>
+        <div class="mountains"><img src="./range.webp" srcset="mobile/range.webp 1240w, range.webp 1942w" sizes="(max-width: 700px) 330px, 1500px" alt="" fetchpriority="high" /></div>
         <div class="layer ice-layer"><img alt="" data-src="ice" /></div>
         <div class="layer galaxy-layer"><img alt="" data-src="milky-way" /></div>
         <div class="layer earth-layer"><img alt="" data-src="earth" /></div>
@@ -174,4 +174,5 @@
     <audio src="./orbit.mp3" loop preload="none"></audio>
   </body>
 </html>
+
 
